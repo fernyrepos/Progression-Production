@@ -18,4 +18,158 @@
 		</prerequisites>
 	</ResearchProjectDef>
 
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_CarvingBoard</defName>
+		<label>Carving board</label>
+		<description>Build a thick, well-worn wooden board that allows for precision cuts. Increases work speed when placed near a butchering table. The sharp blades allow the butcher to extract 10% more meat and leather from any butchered creature. One workbench can only use one carving board.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>24.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li MayRequire="ferny.progressionkitchen">Ferny_ButcherTable</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_CleaverRack</defName>
+		<label>Cleaver rack</label>
+		<description>Build a sturdy rack holding sharp cleavers and knives. Increases work speed when placed near a butchering table. One workbench can only use one cleaver rack.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>25.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li MayRequire="ferny.progressionkitchen">Ferny_ButcherTable</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_NotesStack</defName>
+		<label>Notes stack</label>
+		<description>Build a small desk stocked with numerous notes and pieces of paper. Increases work speed when placed near a research bench. One workbench can only use one notes stack.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>26.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li>Ferny_ResearchBench</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_ResearchBoard</defName>
+		<label>Research board</label>
+		<description>Build a slate or chalkboard for sketching diagrams and sharing ideas. Increases work speed when placed near a research bench. Up to two research benches can be linked to one chalkboard.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>27.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li>Ferny_ResearchBench</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_StonePolisher</defName>
+		<label>Stone polisher</label>
+		<description>Build a polishing wheel that ensures sculptures have a smooth and refined finish. Increases work speed when placed near an art bench. Stone sculptures of awful and poor quality crafted on the linked art bench have a high chance of being upgraded by one quality level. One workbench can only use one stone polisher.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>28.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li>Ferny_SculptingBench</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_SurgicalTools</defName>
+		<label>Surgical tools</label>
+		<description>Build a small stand holding scalpels, clamps, and bone saws. Increases work speed when placed near a bed of any kind, including sleeping spots and hospital beds. One bed can only use one set of surgical tools.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>29.00</researchViewX>
+		<researchViewY>2.35</researchViewY>
+		<prerequisites>
+			<li>ComplexFurniture</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_ChiselRack</defName>
+		<label>Chisel rack</label>
+		<description>Build a small rack filled with various chisels. Increases work speed when placed near a stonecutter's table. One workbench can only use one chisel rack.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>24.00</researchViewX>
+		<researchViewY>3.35</researchViewY>
+		<prerequisites>
+			<li>Stonecutting</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_StoneClamp</defName>
+		<label>Stone clamp</label>
+		<description>Build a simple clamp for holding large stones in place. Increases work speed when placed near a stonecutter's table. The clamp allows higher productivity, increasing resource yield from all recipes by 10%. One workbench can only use one stone clamp.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>25.00</researchViewX>
+		<researchViewY>3.35</researchViewY>
+		<prerequisites>
+			<li>Stonecutting</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_ForgeBellows</defName>
+		<label>Forge bellows</label>
+		<description>Build manually operated bellows that boost airflow to the smithy. Increases work speed when placed near a smithy. Bellows reduce the fuel consumption of the linked workbench by 20%. One workbench can only use one bellows.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>26.00</researchViewX>
+		<researchViewY>3.35</researchViewY>
+		<prerequisites>
+			<li>Smithing</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_MannequinStand</defName>
+		<label>Mannequin stand</label>
+		<description>Build a basic mannequin used to measure and shape garments for more refined results. Increases work speed when placed near a tailoring bench. The mannequin stand allows for more precise measurements, reducing the cost of crafting apparel by 10%. One workbench can only use one mannequin.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>27.00</researchViewX>
+		<researchViewY>3.35</researchViewY>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef>
+		<defName>Ferny_VFEM2_TailoringLoom</defName>
+		<label>Tailoring loom</label>
+		<description>Build a small loom for weaving thread. Increases work speed when placed near a tailoring bench. One workbench can only use one tailoring loom.</description>
+		<baseCost>150</baseCost>
+		<tab>VanillaExpanded</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>28.00</researchViewX>
+		<researchViewY>3.35</researchViewY>
+		<prerequisites>
+			<li>ComplexClothing</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
 </Defs>

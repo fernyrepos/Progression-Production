@@ -95,7 +95,7 @@
         </nomatch>
     </Operation>
 
-<!-- ELECTRIC SMELTER / BIOFUEL REFINERY -->
+<!-- ELECTRIC SMELTER / ELECTRIC CREMATORIUM / BIOFUEL REFINERY -->
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="BiofuelRefining"]/label</xpath>
@@ -109,6 +109,15 @@
 		<value>
 			<researchPrerequisites>
 				<li>Ferny_ElectricSmelter</li>
+			</researchPrerequisites>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="ElectricCrematorium"]/researchPrerequisites</xpath>
+		<value>
+			<researchPrerequisites>
+				<li>Ferny_ElectricCrematorium</li>
 			</researchPrerequisites>
 		</value>
 	</Operation>

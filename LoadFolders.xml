@@ -5,11 +5,15 @@
     <li IfModActive="kentington.saveourship2">Mods and Shit/SOS2</li>
     <li IfModActive="vanillaexpanded.vfeproduction">Mods and Shit/VFE Production</li>
     <li IfModActive="sarg.alphacrafts">Mods and Shit/Alpha Crafts</li>
+    <li IfModActive="sarg.alphabiomes">Mods and Shit/Alpha Biomes</li>
     <li IfModActive="oskarpotocki.vfe.medieval2">Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="talias.VFEHardleatherConcrete">Mods and Shit/Industrial Hardleather Concrete and Cheese</li>
     <li IfModActive="veterano.mythicages.megafaunabestiary">Mods and Shit/Mythic Ages</li>
     <li IfModActiveAll="scpchemfuel.appliances,vanillaexpanded.vchemfuele">Mods and Shit/Appliances Expanded</li>
+    <li IfModActiveAll="scpchemfuel.appliances,vanillaexpanded.vfeproduction">Mods and Shit/Appliances Expanded VFE Production</li>
     <li IfModActive="vanillaexpanded.helixiengas">Mods and Shit/VE Helixien Gas</li>
-    <!-- <li IfModActive="cixwow.helixiengasproduction">Mods and Shit/Helixien Gas Production</li> -->
+    <li IfModActiveAll="cixwow.helixiengasproduction,vanillaexpanded.helixiengas,vanillaexpanded.vfeproduction">Mods and Shit/Helixien Gas Production</li>
+    <li IfModActive="natsuki.manipulatorbeam">Mods and Shit/Manipulator Beam Emitter</li>
+    <li IfModActiveAll="natsuki.manipulatorbeam,ferny.progressionstorage">Mods and Shit/Manipulator Beam Emitter - Progression Storage</li>
   </v1.5>
 </loadFolders>

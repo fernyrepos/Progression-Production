@@ -2,13 +2,173 @@
 <Patch>          
 
 
-                <!-- complex workshops -->
-                <Operation Class="PatchOperationReplace">
+                <!-- Split medieval linkables into individual projects. The original
+                     project def is retained for save compatibility and becomes the
+                     art tool stand project. -->
+                <Operation Class="PatchOperationSequence">
                     <success>Always</success>
-                    <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/label</xpath>
+                    <operations>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/label</xpath>
+                            <value>
+                                <label>Art tool stand</label>
+                            </value>
+                        </li>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/description</xpath>
+                            <value>
+                                <description>Build a rack with chisels, hammers, and other carving tools. Increases work speed when placed near an art bench. One workbench can only use one tool stand.</description>
+                            </value>
+                        </li>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/baseCost</xpath>
+                            <value>
+                                <baseCost>150</baseCost>
+                            </value>
+                        </li>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/researchViewX</xpath>
+                            <value>
+                                <researchViewX>29.00</researchViewX>
+                            </value>
+                        </li>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/researchViewY</xpath>
+                            <value>
+                                <researchViewY>3.35</researchViewY>
+                            </value>
+                        </li>
+                        <li Class="PatchOperationReplace">
+                            <xpath>Defs/ResearchProjectDef[defName="VFEM2_ComplexWorkshops"]/prerequisites</xpath>
+                            <value>
+                                <prerequisites>
+                                    <li>Ferny_SculptingBench</li>
+                                </prerequisites>
+                            </value>
+                        </li>
+                    </operations>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_ArtToolStand"]</xpath>
                     <value>
-                        <label>medieval linkables</label>
+                        <researchPrerequisites Inherit="False">
+                            <li>VFEM2_ComplexWorkshops</li>
+                        </researchPrerequisites>
                     </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_CarvingBoard"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_CarvingBoard</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_CleaverRack"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_CleaverRack</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_NotesStack"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_NotesStack</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_ResearchBoard"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_ResearchBoard</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_StonePolisher"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_StonePolisher</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_SurgicalTools"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_SurgicalTools</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_ChiselRack"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_ChiselRack</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_StoneClamp"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_StoneClamp</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_ForgeBellows"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_ForgeBellows</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_MannequinStand"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_MannequinStand</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+                <Operation Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="VFEM2_TailoringLoom"]</xpath>
+                    <value>
+                        <researchPrerequisites Inherit="False">
+                            <li>Ferny_VFEM2_TailoringLoom</li>
+                        </researchPrerequisites>
+                    </value>
+                </Operation>
+
+
+                <!-- Medieval Overhaul: use finished cleavers in the cleaver rack. -->
+                <Operation Class="PatchOperationFindMod">
+                    <mods>
+                        <li>Medieval Overhaul</li>
+                    </mods>
+                    <match Class="PatchOperationReplace">
+                        <xpath>Defs/ThingDef[defName="VFEM2_CleaverRack"]/costList/Steel</xpath>
+                        <value>
+                            <DankPyon_MeleeWeapon_ButcherCleaver>3</DankPyon_MeleeWeapon_ButcherCleaver>
+                        </value>
+                    </match>
                 </Operation>
 
 

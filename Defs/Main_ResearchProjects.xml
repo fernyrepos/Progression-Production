@@ -42,11 +42,27 @@
 		<baseCost>700</baseCost>
 		<tab>Main</tab>
 		<techLevel>Industrial</techLevel>
-		<researchViewX>4.00</researchViewX>
-		<researchViewY>3.00</researchViewY>
+		<researchViewX>4.25</researchViewX>
+		<researchViewY>3.25</researchViewY>
 		<prerequisites>
 			<li>Electricity</li>
 			<li MayRequire="vanillaexpanded.vfeproduction">Ferny_FueledSmelter</li>
+		</prerequisites>
+	</ResearchProjectDef>
+
+<!-- Electric crematorium -->
+	<ResearchProjectDef>
+		<defName>Ferny_ElectricCrematorium</defName>
+		<label>Electric crematorium</label>
+		<description>Build a huge stone crematorium which vaporizes corpses with extremely high temperatures.</description>
+		<baseCost>700</baseCost>
+		<tab>Main</tab>
+		<techLevel>Industrial</techLevel>
+		<researchViewX>4.25</researchViewX>
+		<researchViewY>4.25</researchViewY>
+		<prerequisites>
+			<li>Electricity</li>
+			<li MayRequire="oskarpotocki.vfe.classical">VFEC_WoodfiredCrematorium</li>
 		</prerequisites>
 	</ResearchProjectDef>
 

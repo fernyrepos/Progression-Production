@@ -2,18 +2,60 @@
 <Patch>
 
 
-<!-- LARGE PRODUCTION BENCHES -->
+<!-- LARGE MACHINING TABLE -->
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/label</xpath>
 		<value>
-			<label>Large production benches</label>
+			<label>Large machining table</label>
 		</value>
 	</Operation>
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/description</xpath>
 		<value>
-			<description>Build manufacturing benches of larger size and efficency.</description>
+			<description>Build a large machining table for faster machining work.</description>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/baseCost</xpath>
+		<value>
+			<baseCost>1500</baseCost>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="VFE_Manufacturing"]/prerequisites</xpath>
+		<value>
+			<prerequisites>
+				<li>Fabrication</li>
+				<li>Machining</li>
+			</prerequisites>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="VFE_TableMachiningLarge"]/researchPrerequisites</xpath>
+		<value>
+			<researchPrerequisites>
+				<li>VFE_Manufacturing</li>
+			</researchPrerequisites>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="VFE_TableSmithyLarge"]/researchPrerequisites</xpath>
+		<value>
+			<researchPrerequisites>
+				<li>Ferny_LargeElectricSmithy</li>
+			</researchPrerequisites>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="VFE_TableTailorLarge"]/researchPrerequisites</xpath>
+		<value>
+			<researchPrerequisites>
+				<li>Ferny_LargeTailoringTable</li>
+			</researchPrerequisites>
 		</value>
 	</Operation>
 
@@ -38,6 +80,3 @@
 	</Operation>
 
 </Patch>
-
-
-

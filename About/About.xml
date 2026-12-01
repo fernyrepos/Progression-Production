@@ -6,6 +6,7 @@
 	<supportedVersions>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<description>Overhauls production research.</description>
 	<loadAfter>
@@ -28,8 +29,11 @@
 		<li>oskarpotocki.vfe.classical</li>
 		<li>oskarpotocki.vfe.tribals</li>
 		<li>sarg.alphacrafts</li>
+		<li>sarg.alphabiomes</li>
 		<li>oskarpotocki.vfe.medieval2</li>
 		<li>talias.VFEHardleatherConcrete</li>
 		<li>veterano.mythicages.megafaunabestiary</li>
+		<li>natsuki.manipulatorbeam</li>
+		<li>ferny.progressionstorage</li>
 	</loadAfter>
 </ModMetaData>
